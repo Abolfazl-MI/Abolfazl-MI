@@ -1,5 +1,11 @@
-<h1 align="center">Hey 👋 I'm Abolfazl Mashhadi</h1>
-
+<h1 align="center">
+  Hey
+  <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/main/images/Developer.gif"
+       alt="Developer animation"
+       height="30"
+       width="30">
+  I'm Abolfazl Mashhadi
+</h1>
 <p align="center">
   Full-stack web and mobile developer building with JavaScript, TypeScript, Dart, Flutter, Next.js, Express, and NestJS.
 </p>
