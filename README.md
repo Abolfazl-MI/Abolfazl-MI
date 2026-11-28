@@ -15,9 +15,17 @@
   <img src="https://streak-stats.demolab.com/?user=abolfazl-mi&theme=nightowl&hide_border=true&cache_seconds=86400" alt="Abolfazl's GitHub Streak" width="49%" />
 </p>
 
+## 💻 My Tech Stack
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=abolfazl-mi&theme=github-dark&mode=dark" alt="Top Languages" />
+  <img src="https://img.shields.io/badge/JavaScript- F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
 </p>
+
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=abolfazl-mi&theme=github-dark&mode=dark" alt="Abolfazl's GitHub Trophies" />
 </p>
