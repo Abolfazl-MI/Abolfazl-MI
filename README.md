@@ -17,7 +17,7 @@
 
 ## 💻 My Tech Stack
 <p align="center">
-  <img src="https://img.shields.io/badge/JavaScript- F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
@@ -78,10 +78,18 @@
 
 ## 🔗 Connect with Me
 <p align="center">
-  <a href="https://www.linkedin.com/in/abolfazl-mashhadi/" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·
-  <a href="mailto:abolfazlmashhadi93@gmail.com">Email</a> ·
-  <a href="https://t.me/abolfazl_mashhadi_dev" target="_blank" rel="noopener noreferrer">Telegram: @abolfazl_mashhadi_dev</a> ·
-  <a href="https://www.instagram.com/abolfazl_mashhadi_dev/" target="_blank" rel="noopener noreferrer">Instagram: @abolfazl_mashhadi_dev</a>
+  <a href="https://www.linkedin.com/in/abolfazl-mashhadi/" target="_blank" rel="noopener noreferrer">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/Color/LinkedIN.svg" alt="LinkedIn" width="48" height="48" />
+  </a>
+  <a href="mailto:abolfazlmashhadi93@gmail.com">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/Color/Gmail.svg" alt="Email" width="48" height="48" />
+  </a>
+  <a href="https://t.me/abolfazl_mashhadi_dev" target="_blank" rel="noopener noreferrer">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/Color/Telegram.svg" alt="Telegram" width="48" height="48" />
+  </a>
+  <a href="https://www.instagram.com/abolfazl_mashhadi_dev/" target="_blank" rel="noopener noreferrer">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/Color/Instagram.svg" alt="Instagram" width="48" height="48" />
+  </a>
 </p>
 
 <picture>
